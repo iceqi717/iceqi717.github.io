@@ -1,0 +1,10 @@
+{
+  "name": "my-web",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs"
+  },
+  "dependencies": {
+    "vitepress": "^1.0.0"
+  }
+}
