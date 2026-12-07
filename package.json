@@ -2,9 +2,13 @@
   "name": "my-web",
   "scripts": {
     "dev": "vitepress dev docs",
-    "build": "vitepress build docs"
+    "build": "vitepress build docs",
+    "deploy": "gh-pages -d docs/.vitepress/dist"
   },
   "dependencies": {
     "vitepress": "^1.0.0"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
